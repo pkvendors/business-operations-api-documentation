@@ -36,3 +36,18 @@ Software developers, integration specialists, and technical teams.
 
 ### Project Status
 Demonstration project for a technical writing portfolio.
+
+## API Testing Documentation
+
+This document demonstrates functional API testing for the BOMS Employee Management API.
+
+It includes:
+
+- Business requirements and acceptance criteria
+- API test scenarios and test cases
+- Sample HTTP requests and JSON responses
+- Expected and actual results
+- Pass/fail test outcomes
+- Defect reporting and troubleshooting
+
+[View API Testing Documentation](docs/api-testing.md)
